@@ -1,6 +1,3 @@
-структура, приблизительно + сделать реадми: 
-
-01_stat_tests.py          Расчет плотностей распределения, критериев хи-квадрат и Колмогорова–Смирнова  
-02_ml_classification.py   Обучение Decision Tree (CART) и k-NN, кросс-валидация  
-03___                     Зеркальность   
-utils.py                  Вспомогательные функции  
+    pylidlight.py   Lidar and ERA5 data access
+    consts.py       Constants and measurement labels
+    step2utils.py   Dataset preparation and helper functions

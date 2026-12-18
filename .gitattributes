@@ -1,0 +1,5 @@
+*.md text eol=lf
+*.py text eol=lf
+*.ipynb text eol=lf
+requirements.txt text eol=lf
+data/era5.db filter=lfs diff=lfs merge=lfs -text

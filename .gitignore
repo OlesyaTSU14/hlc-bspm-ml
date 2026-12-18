@@ -79,6 +79,20 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
+# Local research databases and SQLite sidecars
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+!/data/era5.db
+
+# macOS archive metadata
+__MACOSX/
+._*
+.DS_Store
+
 # IPython
 profile_default/
 ipython_config.py
