@@ -10,7 +10,7 @@ The codebase implements the comparative analysis of sequential (2009–2015) and
 
 
 #### Authors 
-Ivan Akimov 
+Ivan Akimov  
 Olesia kuchinskaia   
 Maxim Penzin  
 Roman Ostanin
