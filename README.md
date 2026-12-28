@@ -11,6 +11,6 @@ The codebase implements the comparative analysis of sequential (2009–2015) and
 
 #### Authors 
 Ivan Akimov  
-Olesia kuchinskaia   
+Olesia Kuchinskaia   
 Maxim Penzin  
 Roman Ostanin
