@@ -7,10 +7,3 @@ The codebase implements the comparative analysis of sequential (2009–2015) and
 2. Statistical Distribution Analysis: Probability density estimation of the diagonal BSPM elements (m₂₂, m₃₃, m₄₄) and two-sample Kolmogorov–Smirnov / Pearson's χ² hypothesis testing.
 3. Thermodynamic Regime Classification: Supervised binary classification (Decision Tree CART and k-Nearest Neighbors) in the temperature–pressure (T, P) coordinate space to delineate dominant ice crystal habit zones.
 4. Specularity & Anisotropy Evaluation: Filtering of specular high-level clouds (horizontally oriented ice crystals) and assessment of instantaneous optical anisotropy (m₃₃ ≠ m₄₄).
-
-
-#### Authors 
-Ivan Akimov  
-Olesia Kuchinskaia   
-Maxim Penzin  
-Roman Ostanin
